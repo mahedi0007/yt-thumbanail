@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Thumbnail Downloader</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">🎥 YouTube Thumbnail Downloader</h1>
+                <p class="subtitle">Extract and download high-quality YouTube video thumbnails instantly</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Preview Section -->
+            <section class="preview-section">
+                <!-- Input Area -->
+                <div class="search-area">
+                    <h2 class="section-title">Search Videos</h2>
+                    <div class="input-group" style="max-width: 100%;">
+                        <div class="input-wrapper">
+                            <input type="text" id="videoUrl" placeholder="https://www.youtube.com/watch?v=..." 
+                                class="input-field">
+                            <button id="fetchBtn" class="btn btn-primary">Add Video</button>
+                        </div>
+                    </div>
+                    <div id="errorMessage" class="error-message"></div>
+                </div>
+
+                <!-- Videos Grid -->
+                <div class="videos-grid-wrapper">
+                    <div class="videos-grid" id="videosGrid">
+                        <!-- Video cards will be dynamically added here -->
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="empty-state" id="emptyState">
+                        <div class="empty-icon">🎬</div>
+                        <p>Enter a YouTube URL to add videos to your preview</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Info Section -->
+            <section class="info-section">
+                <h3>ℹ️ How to Use</h3>
+                <ol class="info-list">
+                    <li>Paste a YouTube video URL in the input field</li>
+                    <li>Click "Add Video" to load the preview</li>
+                    <li>Videos appear in a grid layout</li>
+                    <li>Click on any video card to see more options</li>
+                </ol>
+            </section>
+
+            <!-- Format Info -->
+            <section class="format-info">
+                <h3>📋 Supported Formats</h3>
+                <ul class="format-list">
+                    <li><strong>URL Format:</strong> youtube.com/watch?v=VIDEO_ID</li>
+                    <li><strong>Short URL:</strong> youtu.be/VIDEO_ID</li>
+                    <li><strong>Format:</strong> JPEG</li>
+                    <li><strong>Quality:</strong> Up to 1280x720 (Maximum Resolution)</li>
+                </ul>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 YouTube Thumbnail Downloader | Made with ❤️</p>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
